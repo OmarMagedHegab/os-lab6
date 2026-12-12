@@ -25,5 +25,8 @@ void fillReady(Result &res, const std::vector<Process> &processes, int lastInsta
 
 // Part 1 schedulers
 Result runFCFS(const std::vector<Process> &processes, int lastInstant);
+Result runSPN(const std::vector<Process> &processes, int lastInstant);
+Result runSRT(const std::vector<Process> &processes, int lastInstant);
+Result runHRRN(const std::vector<Process> &processes, int lastInstant);
 
 #endif

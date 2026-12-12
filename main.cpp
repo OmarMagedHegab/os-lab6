@@ -184,6 +184,12 @@ int main() {
         Result res;
         if (policies[i].type == 1) {
             res = runFCFS(processes, lastInstant);
+        } else if (policies[i].type == 3) {
+            res = runSPN(processes, lastInstant);
+        } else if (policies[i].type == 4) {
+            res = runSRT(processes, lastInstant);
+        } else if (policies[i].type == 5) {
+            res = runHRRN(processes, lastInstant);
         } else {
             res.timeline.assign(n, string(lastInstant, ' '));
             res.finish.assign(n, 0);
