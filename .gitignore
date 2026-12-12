@@ -1,0 +1,6 @@
+lab6
+*.o
+*.out
+*.tar.gz
+*.tar.gz.pdf
+.vscode/
