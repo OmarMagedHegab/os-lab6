@@ -184,6 +184,8 @@ int main() {
         Result res;
         if (policies[i].type == 1) {
             res = runFCFS(processes, lastInstant);
+        } else if (policies[i].type == 2) {
+            res = runRR(processes, lastInstant, policies[i].quantum);
         } else if (policies[i].type == 3) {
             res = runSPN(processes, lastInstant);
         } else if (policies[i].type == 4) {

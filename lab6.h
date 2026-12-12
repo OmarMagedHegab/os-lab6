@@ -22,11 +22,15 @@ struct Result {
 };
 
 void fillReady(Result &res, const std::vector<Process> &processes, int lastInstant, bool isAging);
+bool compareArrival(Process a, Process b);
 
 // Part 1 schedulers
 Result runFCFS(const std::vector<Process> &processes, int lastInstant);
 Result runSPN(const std::vector<Process> &processes, int lastInstant);
 Result runSRT(const std::vector<Process> &processes, int lastInstant);
 Result runHRRN(const std::vector<Process> &processes, int lastInstant);
+
+// Part 2 schedulers
+Result runRR(const std::vector<Process> &processes, int lastInstant, int quantum);
 
 #endif
