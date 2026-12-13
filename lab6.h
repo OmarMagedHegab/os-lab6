@@ -13,7 +13,7 @@ struct Process {
 
 struct Policy {
     int type;
-    int quantum; // only used for RR and Aging
+    int quantum; // used for RR and Aging
 };
 
 struct Result {
@@ -32,5 +32,8 @@ Result runHRRN(const std::vector<Process> &processes, int lastInstant);
 
 // Part 2 schedulers
 Result runRR(const std::vector<Process> &processes, int lastInstant, int quantum);
+Result runFB1(const std::vector<Process> &processes, int lastInstant);
+Result runFB2i(const std::vector<Process> &processes, int lastInstant);
+Result runAging(const std::vector<Process> &processes, int lastInstant, int quantum);
 
 #endif
