@@ -192,6 +192,12 @@ int main() {
             res = runSRT(processes, lastInstant);
         } else if (policies[i].type == 5) {
             res = runHRRN(processes, lastInstant);
+        } else if (policies[i].type == 6) {
+            res = runFB1(processes, lastInstant);
+        } else if (policies[i].type == 7) {
+            res = runFB2i(processes, lastInstant);
+        } else if (policies[i].type == 8) {
+            res = runAging(processes, lastInstant, policies[i].quantum);
         } else {
             res.timeline.assign(n, string(lastInstant, ' '));
             res.finish.assign(n, 0);
